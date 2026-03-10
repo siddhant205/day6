@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Disable Button</title>
+<style>
+body{
+    background-color: black;
+    color: white;
+    text-align: center;
+    font-family: Arial;
+}
+
+button{
+    padding: 10px 20px;
+    font-size: 16px;
+}
+</style>
+</head>
+<body>
+    <h1>Welcome to My Web Page</h1>
+<p>This is a simple example of using an event listener in JavaScript.</p>
+<p>When you click the button below, it will become disabled.</p>
+
+
+<button id="myBtn">Click Me</button>
+
+<script>
+const button = document.getElementById("myBtn");
+
+button.addEventListener("click", function() {
+    button.innerText = "Please wait....";
+    button.disabled = true;
+});
+</script>
+
+</body>
+</html>
